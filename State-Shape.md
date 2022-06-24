@@ -1,4 +1,4 @@
-
+```js
 store = {
     session: {},
     businessDetail: {
@@ -22,3 +22,4 @@ store = {
         optionalOrderedList: []
     }
 }
+```
