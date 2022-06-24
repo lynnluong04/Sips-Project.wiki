@@ -4,4 +4,4 @@ Welcome to the Sips-Solo-Project wiki!
 - List of features for the MVP
 
 ## [Database Schema](./database-schema)
-- Our PostgreSQL Database Schema
+- PostgreSQL Database Schema
