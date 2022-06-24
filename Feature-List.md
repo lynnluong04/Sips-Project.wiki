@@ -13,10 +13,9 @@
 * Users can delete their own reviews
 
 ## Bonus Features to consider
-
-## 1. Likes
-## 2. Profile
-## 3. Friends
-## 4. Search/filters
-## 5. Google Maps
+1. Likes
+2. Profile
+3. Friends
+4. Search/filters
+5. Google Maps
 
